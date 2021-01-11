@@ -1,0 +1,14 @@
+**1. What do you like about your solution?**
+The solution meets all the requested requirements.
+
+**2. What do you dislike about your solution?**
+The component cannot be easily installed and used in other projects. Right now I picked this solution because it was faster to have an initial setup where I could immediately work on the component.
+
+**3. If you had a full day more to work on this, what would you improve?**
+Not sure if one day will suffice but I would add the following things:
+- search and test other ways to throttle the number of API requests.
+- add unit and e2e tests and integrate them into the build workflow.
+- collaborate with a designer to improve the styles and make the component more user friendly. In my opinion at least two more things should be added: some sort of loading animation and when the user clicks outside the input, the results box should disappear.
+
+**4. If you would start from scratch now, what would you do differently?**
+I would ask from the beginning if this should be a reusable component that can be published and then installed in any other React project.
